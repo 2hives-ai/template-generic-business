@@ -1,6 +1,6 @@
 # Generic business
 
-A starter project for a small business. Six lanes covering the typical functions every business needs to keep on top of: accounts payable, accounts receivable, R&D, operations, website, marketing.
+A starter Hive for a small business. Six lanes covering the typical functions every business needs to keep on top of: accounts payable, accounts receivable, R&D, operations, website, marketing.
 
 ## What's in this template
 
