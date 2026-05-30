@@ -1,0 +1,13 @@
+slug: generic-business
+name: Generic business
+description: "Small business — AP, AR, R&D, operations, website, marketing."
+category: business
+recommended_agents:
+  - accounts-payable
+  - accounts-receivable
+  - rd
+  - operations
+  - website
+  - marketing
+icon: briefcase
+order: 20
